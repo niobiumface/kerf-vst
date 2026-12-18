@@ -2,6 +2,8 @@
 
 Free soft clipper for Windows – the second unit of the n-f.pro Studio Series. A photoreal 1U rack unit for 808s, drums and the master: four clip circuits (DIODE, TAPE, TUBE, HARD) with a knee control, an 808 SPLIT that gives the low band its own harder clip, a sample-peak ceiling that holds after the oversampling, OUTPUT with auto gain, parallel MIX and DELTA to hear only what is cut. Needle meter (dB cut or output) and an LED chain that flashes with every clip, 16 factory programs, user presets and A/B.
 
+<img src="docs/screenshot.webp" alt="KERF K-808 plugin window" width="960">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/kerf/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 support or the Standalone x64 executable. Built with C++20 & JUCE in double precision, clip curve at 8x the host rate with antiderivative anti-aliasing · release audit (`kerf_snapshot --audit`) and measurements (`kerf_snapshot --measure`) in the [source repository](https://github.com/niobiumface/nf-vst-plugins/tree/main/plugins/Kerf) · passes pluginval at strictness 10.
 
 ## Download
